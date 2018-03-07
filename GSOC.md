@@ -1,20 +1,34 @@
-# Google Summer of Code Ideas
+# Google Summer of Code 2018 Ideas
 
-About MyOrg
-Tell the students a bit about your organization. Here's some questions you might want to answer:
+## What software are we creating?
 
-What software are you creating?
-Why is it interesting?
-Who uses it?
+Scikit-Criteria[0] is an still young package that implements several multi-criteria methods (MCDM)[1]. 
+
+> Multiple-criteria decision-making (MCDM) or multiple-criteria decision analysis (MCDA) is a sub-discipline of 
+  operations research that explicitly evaluates multiple conflicting criteria in decision making 
+  What software are you creating?
+
+The project is still small and really easy to understand by a new developer, and  Is currently used mostly in the scientific community for conducting research about decision making.
+
 What languages is it written in?
 How is it going to change the world?
-Contacting MyOrg
-IRC channel:
-Mailing list(s):
-List contact methods you actually use and will have mentors monitoring!
-Include any special instructions/info about communicating: e.g. what time zones are your mentors in? do you prefer it if gsoc students introduce themselves first or just dive in? are there any common mistakes students make when making a first impression?
 
-Getting Started
+## Contacting Scikit-Criteria
+
+**Mailing list(s):** https://github.com/leliel12/scikit-criteria
+
+Please contact us if you are interested in the project.
+
+## Guidelines & requirements
+
+The main conditions to work with Scikit-Criteria are:
+
+* Understanding of [Python](https://docs.python.org/3/tutorial/) and OOP
+* Understand [git](https://try.github.io/levels/1/challenges/1)
+* Basic knowledge of the Python Scientific Stack ([Numpy](https://docs.scipy.org/doc/numpy-dev/user/quickstart.html) + [Scipy](https://docs.scipy.org/doc/scipy/reference/tutorial/))
+
+## Getting Started
+
 Links to setup instructions go here. Some suggested things to answer:
 
 Where is the link to a setup guide for new developers?
@@ -22,6 +36,7 @@ Are there any unusual libraries/applications that need to be installed first?
 What type of source control do you use? (include links to help and setup guides!)
 What's the process for submitting your first bug fix?
 Where should students look to find easy bugs to try out?
+
 Writing your GSoC application
 Links to advice about applications and the application template goes here.
 
